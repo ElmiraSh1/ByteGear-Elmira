@@ -75,13 +75,18 @@ body {
 }
 .hero {
   min-height: 600px;
-  padding: 60px 8%;
+  padding: 30px 8%;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
+.hero .text {
+  position: relative;
+  top: -55px;
+}
 .text {
   width: 50%;
+  align-self: flex-status;
 }
 .small-title {
   color: #39ff6a;
@@ -92,6 +97,7 @@ body {
 .text h1 {
   font-size: 60px;
   margin-bottom: 25px;
+  line-height: 1.05;
 }
 .text h1 em {
   color: #39ff6a;
@@ -519,7 +525,9 @@ footer {
 }
 
 .slider-section {
-  padding: 40px 8%;
+  max-width: 1100px;
+  margin: -60px auto 0;
+  padding: 0 20px 40px;
 }
 
 .slider-box {
@@ -549,12 +557,12 @@ footer {
   color: #39ff6a;
   font-size: 14px;
   letter-spacing: 3px;
-  margin-bottom: 15px;
+  margin-bottom: 10px;
 }
 
 .slide-text h2 {
-  font-size: 36px;
-  margin-bottom: 15px;
+  font-size: 32px;
+  margin-bottom: 10px;
 }
 
 .slide-text h2 em {
@@ -586,7 +594,7 @@ footer {
   justify-content: center;
   align-items: center;
   gap: 20px;
-  padding: 20px;
+  padding: 12px;
 }
 
 .arrow-btn {
